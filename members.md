@@ -1,6 +1,6 @@
-# Team Members — Group 05
+# Team Members — Group E
 
-- Member 1: Ghaza00
-- Member 2: qamelouk
-- Member 3: 
+- Member 1: Ghaza Chekir
+- Member 2: Melouk Aymen
+- Member 3: Benaissa Sarah 
 - Member 4: 
